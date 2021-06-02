@@ -9,4 +9,4 @@ Islam Made Easy Developer Center Guidelines
 - Some knowledge of Dart and how to use Flutter is preferable for a head start.
 - UI/UX Design skills are appreciable but not mandatory
 - Some idea about Firebase or willingness to learn it
-- The please see [Contribution Guidelines for Developers](https://github.com/Islam-Made-Easy/developer-center/wiki/Contribution-Guidelines-for-Developers)
+- Then please see [Contribution Guidelines for Developers](https://github.com/Islam-Made-Easy/developer-center/wiki/Contribution-Guidelines-for-Developers)
