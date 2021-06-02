@@ -2,4 +2,11 @@
 
 Islam Made Easy Developer Center Guidelines
 
-Before contribute please [visit](https://github.com/Islam-Made-Easy/developer-center/wiki/Contribution-Guidelines-for-Developers)
+## Requirements to contribute
+
+- Basic knowledge of programming is mandatory
+- The ability to use Git and GitHub
+- Some knowledge of Dart and how to use Flutter is preferable for a head start.
+- UI/UX Design skills are appreciable but not mandatory
+- Some idea about Firebase or willingness to learn it
+- The please [visit](https://github.com/Islam-Made-Easy/developer-center/wiki/Contribution-Guidelines-for-Developers)
