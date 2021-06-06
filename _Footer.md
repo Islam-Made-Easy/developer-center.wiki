@@ -1,0 +1,1 @@
+Before pushing please check if [you follow proper guidelines ](https://github.com/Islam-Made-Easy/developer-center/wiki/Contribution-Guidelines-for-Developers)
