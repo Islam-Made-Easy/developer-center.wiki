@@ -27,7 +27,7 @@ git clone https://github.com/<your-github-username>/Islam-Made-Easy
 cd Islam-Made-Easy
 ```
 
-**4.** Checkout from master to development branch.
+**4.** Checkout from main to development branch.
 
 ```terminal
 git checkout development
@@ -46,5 +46,8 @@ git checkout development
 ```terminal
 git push -u origin development
 ```
+
+
+
 
 
