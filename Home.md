@@ -13,7 +13,7 @@ Islam Made Easy Developer Center Guidelines
 
 ### How to make a Pull Request:
 
-**1.** Fork [this](https://github.com/Islam-Made-Easy/Islam-Made-Easy) repository.
+**1.** Fork [this](https://github.com/Islam-Made-Easy/islam_made_easy) repository.
 
 **2.** Clone the forked repository.
 
