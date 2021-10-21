@@ -18,13 +18,13 @@ Islam Made Easy Developer Center Guidelines
 **2.** Clone the forked repository.
 
 ```terminal
-git clone https://github.com/<your-github-username>/Islam-Made-Easy
+git clone https://github.com/Islam-Made-Easy/islam_made_easy.git
 ```
 
 **3.** Navigate to the project directory.
 
 ```terminal
-cd Islam-Made-Easy
+cd islam_made_easy
 ```
 
 **4.** Checkout from main to development branch.
