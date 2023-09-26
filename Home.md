@@ -2,7 +2,7 @@
 
 Islam Made Easy Developer Center Guidelines
 
-## Requirements to contribute
+## Requirements to contribute (IME APP)
 
 - Basic knowledge of programming is mandatory
 - The ability to use Git and GitHub
@@ -27,12 +27,12 @@ git clone https://github.com/Islam-Made-Easy/islam_made_easy.git
 cd islam_made_easy
 ```
 
-**4.** Checkout from main to development branch.
+**4.** Checkout from the main to the development branch.
 
 ```terminal
 git checkout development
 ```
-**5.** Make changes in source code.
+**5.** Make changes in the source code.
 
 **6.** Commit your changes.
 
