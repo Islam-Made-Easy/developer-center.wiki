@@ -13,7 +13,7 @@ The main branch of [this repository](https://github.com/Islam-Made-Easy/Islam-Ma
 * Flutter version • 3.13.1 • channel stable
 * Framework • revision 83b9e99cfb
 * Engine • revision d5adde01dd
-* Dart version • 2.15.0 (build 2.15.0-42.0.dev)
+* Dart version • 3.1.0 (stable)
 * Android Studio Arctic Fox | 2020.3.1
 
 If you've never run a desktop build before, you will need to enable it with a one-time command for your current platform:
